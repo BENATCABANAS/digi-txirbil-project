@@ -1,10 +1,12 @@
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import Image from "next/image";
 import {
   ArrowDownRight,
   ArrowRight,
   Droplets,
   Factory,
+  Gauge,
   HeartPulse,
   Plane,
   ShieldCheck,
@@ -271,6 +273,91 @@ export default function Home() {
             <span className="rounded-full border border-orange-200 bg-orange-50 px-3 py-1.5 text-xs font-semibold text-orange-700 dark:border-orange-900 dark:bg-orange-950/50 dark:text-orange-300">
               10 clientes recurrentes
             </span>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="proyecto"
+        className="border-y border-slate-200/80 bg-white py-16 dark:border-slate-800 dark:bg-slate-900/40 sm:py-20"
+      >
+        <div className="mx-auto grid w-full max-w-[1440px] items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+          <div className="relative mx-auto w-full max-w-xl">
+            <div className="absolute -left-5 -top-5 h-32 w-32 rounded-full bg-cyan-300/40 blur-3xl dark:bg-cyan-500/20" />
+            <div className="absolute -bottom-5 -right-4 h-36 w-36 rounded-full bg-violet-300/40 blur-3xl dark:bg-violet-500/20" />
+            <div className="relative overflow-hidden rounded-3xl border border-slate-200 shadow-xl shadow-blue-950/10 dark:border-slate-700">
+              <Image
+                src="/txirbil-planta.svg"
+                width={760}
+                height={520}
+                alt="Ilustración de una máquina CNC y un panel digital para controlar la producción"
+                className="h-auto w-full"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+              />
+            </div>
+            <span className="absolute -bottom-4 left-4 rounded-xl border border-white/70 bg-white/95 px-4 py-2 text-xs font-semibold text-slate-700 shadow-lg dark:border-slate-700 dark:bg-slate-900/95 dark:text-slate-200">
+              Del taller a los datos
+            </span>
+          </div>
+
+          <div>
+            <p className="text-sm font-bold uppercase tracking-[0.18em] text-cyan-700 dark:text-cyan-300">
+              El proyecto
+            </p>
+            <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+              ¿Qué vamos a crear?
+            </h2>
+            <p className="mt-4 text-base leading-7 text-slate-600 dark:text-slate-300">
+              Estamos desarrollando TXIRBIL Planta 4.0: una plataforma web para
+              sustituir el papel y las hojas de cálculo por información
+              organizada y accesible para cada perfil de la empresa.
+            </p>
+
+            <div className="mt-7 space-y-4">
+              <div className="flex gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-blue-50 text-blue-700 dark:bg-blue-950/60 dark:text-blue-300">
+                  <Factory className="h-5 w-5" />
+                </span>
+                <div>
+                  <h3 className="font-semibold">Digitalizar el trabajo diario</h3>
+                  <p className="mt-1 text-sm leading-5 text-slate-500 dark:text-slate-400">
+                    Registrar partes de producción e incidencias y consultar
+                    órdenes de fabricación.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-violet-50 text-violet-700 dark:bg-violet-950/60 dark:text-violet-300">
+                  <Gauge className="h-5 w-5" />
+                </span>
+                <div>
+                  <h3 className="font-semibold">Entender el rendimiento de planta</h3>
+                  <p className="mt-1 text-sm leading-5 text-slate-500 dark:text-slate-400">
+                    Reunir indicadores de producción, calidad, entregas y
+                    tiempos de parada para apoyar las decisiones.
+                  </p>
+                </div>
+              </div>
+              <div className="flex gap-3">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300">
+                  <ShieldCheck className="h-5 w-5" />
+                </span>
+                <div>
+                  <h3 className="font-semibold">Proteger la información</h3>
+                  <p className="mt-1 text-sm leading-5 text-slate-500 dark:text-slate-400">
+                    Organizar el acceso según el perfil y proteger los datos
+                    con autenticación y permisos.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <p className="mt-7 rounded-xl border-l-4 border-orange-400 bg-orange-50 px-4 py-3 text-sm leading-6 text-orange-950 dark:bg-orange-950/30 dark:text-orange-100">
+              <strong>Estado del proyecto:</strong> la portada y la estructura
+              inicial ya están creadas. Los formularios de planta, los
+              indicadores conectados a datos y las funciones de IA son parte
+              del trabajo previsto.
+            </p>
           </div>
         </div>
       </section>

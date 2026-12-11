@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" fill="none">
+  <title>TXIRBIL Planta 4.0: mecanizado conectado</title>
+  <desc>Ilustración original de una máquina CNC junto a un panel digital de producción, calidad y órdenes.</desc>
+  <defs>
+    <linearGradient id="background" x1="25" y1="15" x2="720" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1834"/>
+      <stop offset=".55" stop-color="#173B78"/>
+      <stop offset="1" stop-color="#4C2B86"/>
+    </linearGradient>
+    <linearGradient id="machine" x1="95" y1="92" x2="460" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset=".55" stop-color="#CBD5E1"/>
+      <stop offset="1" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="130" y1="140" x2="390" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#12365B"/>
+      <stop offset="1" stop-color="#071527"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="275" y1="0" x2="335" y2="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="145" y2="95" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#3B82F6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 230 -300 0 382 250)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" stroke="#BAE6FD" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="shadow" x="52" y="80" width="660" height="390" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+  <rect width="760" height="520" rx="32" fill="url(#background)"/>
+  <rect width="760" height="520" rx="32" fill="url(#glow)"/>
+  <rect width="760" height="520" rx="32" fill="url(#grid)"/>
+  <circle cx="640" cy="84" r="72" fill="#A78BFA" fill-opacity=".12"/>
+  <circle cx="95" cy="420" r="90" fill="#22D3EE" fill-opacity=".1"/>
+
+  <ellipse cx="371" cy="430" rx="282" ry="25" fill="#020617" fill-opacity=".45" filter="url(#shadow)"/>
+  <path d="M67 420H703" stroke="#BAE6FD" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M128 446H643" stroke="#BAE6FD" stroke-opacity=".1" stroke-width="1"/>
+
+  <g>
+    <rect x="83" y="93" width="402" height="308" rx="24" fill="url(#machine)" stroke="#E2E8F0" stroke-width="2"/>
+    <path d="M107 119C107 108.507 115.507 100 126 100H444C454.493 100 463 108.507 463 119V146H107V119Z" fill="#E2E8F0"/>
+    <circle cx="129" cy="123" r="5" fill="#22C55E"/>
+    <circle cx="147" cy="123" r="5" fill="#F59E0B"/>
+    <circle cx="165" cy="123" r="5" fill="#EF4444"/>
+    <rect x="107" y="147" width="282" height="216" rx="10" fill="url(#glass)" stroke="#64748B" stroke-width="3"/>
+    <path d="M248 150V360" stroke="#94A3B8" stroke-opacity=".55" stroke-width="5"/>
+    <path d="M265 151V360" stroke="#E2E8F0" stroke-opacity=".55" stroke-width="2"/>
+    <path d="M133 174H214" stroke="#67E8F9" stroke-opacity=".35" stroke-width="2"/>
+    <path d="M133 184H194" stroke="#67E8F9" stroke-opacity=".22" stroke-width="2"/>
+    <path d="M303 174H366" stroke="#67E8F9" stroke-opacity=".25" stroke-width="2"/>
+
+    <rect x="271" y="177" width="76" height="35" rx="7" fill="url(#orange)"/>
+    <path d="M287 212V255L300 271H319L332 255V212H287Z" fill="#CBD5E1"/>
+    <path d="M300 268H319V290H300V268Z" fill="#F97316"/>
+    <path d="M309.5 290V316" stroke="#FB923C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M154 311H350" stroke="#64748B" stroke-width="8" stroke-linecap="round"/>
+    <path d="M174 311V331M330 311V331" stroke="#94A3B8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M213 300L238 284H274L294 300V311H213V300Z" fill="url(#cyan)"/>
+    <path d="M224 297L241 288H271L283 297H224Z" fill="#BAE6FD" fill-opacity=".65"/>
+    <circle cx="310" cy="322" r="5" fill="#FDBA74"/>
+    <circle cx="299" cy="333" r="3" fill="#67E8F9"/>
+    <circle cx="323" cy="336" r="4" fill="#A78BFA"/>
+
+    <path d="M90 367H478V385C478 393.837 470.837 401 462 401H106C97.163 401 90 393.837 90 385V367Z" fill="#64748B"/>
+    <path d="M120 401V415M450 401V415" stroke="#94A3B8" stroke-width="12" stroke-linecap="round"/>
+    <path d="M111 417H459" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <rect x="511" y="111" width="190" height="276" rx="21" fill="#0B1225" stroke="#A5B4FC" stroke-opacity=".6" stroke-width="2"/>
+    <path d="M511 132C511 120.402 520.402 111 532 111H680C691.598 111 701 120.402 701 132V158H511V132Z" fill="#172554"/>
+    <circle cx="531" cy="135" r="4" fill="#67E8F9"/>
+    <text x="545" y="139" fill="#E0F2FE" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">TXIRBIL · PLANTA</text>
+
+    <rect x="528" y="177" width="156" height="54" rx="11" fill="#172554"/>
+    <rect x="540" y="189" width="30" height="30" rx="9" fill="#2563EB"/>
+    <path d="M548 205L553 200L558 203L563 195" stroke="#BAE6FD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="580" y="197" fill="#94A3B8" font-family="Arial, sans-serif" font-size="9">PRODUCCIÓN</text>
+    <path d="M580 208H663" stroke="#60A5FA" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="528" y="241" width="156" height="54" rx="11" fill="#172554"/>
+    <rect x="540" y="253" width="30" height="30" rx="9" fill="#059669"/>
+    <path d="M548 268L552 272L562 261" stroke="#D1FAE5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="580" y="261" fill="#94A3B8" font-family="Arial, sans-serif" font-size="9">CALIDAD</text>
+    <path d="M580 272H649" stroke="#34D399" stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="528" y="305" width="156" height="54" rx="11" fill="#172554"/>
+    <rect x="540" y="317" width="30" height="30" rx="9" fill="#C2410C"/>
+    <path d="M547 332H562M559 328L563 332L559 336" stroke="#FFEDD5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="580" y="325" fill="#94A3B8" font-family="Arial, sans-serif" font-size="9">ÓRDENES</text>
+    <path d="M580 336H653" stroke="#FB923C" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <rect x="108" y="461" width="210" height="31" rx="15.5" fill="#0F172A" fill-opacity=".75" stroke="#BAE6FD" stroke-opacity=".18"/>
+  <circle cx="127" cy="476.5" r="4" fill="#34D399"/>
+  <text x="140" y="480" fill="#E0F2FE" font-family="Arial, sans-serif" font-size="10" font-weight="600" letter-spacing=".8">MECANIZADO DE PRECISIÓN</text>
+</svg>
