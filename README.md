@@ -6,7 +6,7 @@
 | | |
 |---|---|
 | **Autor/a** | BEÑAT CABANAS LOURIDO |
-| **Web publicada** | https://digi-txirbil-project-nine.vercel.app/ |
+| **Web publicada** | https://digi-txirbil-project-git-main-benat-cabanas.vercel.app/ |
 | **Usuarios de prueba** | Pendientes de documentar |
 
 ---
