@@ -5,9 +5,9 @@
 
 | | |
 |---|---|
-| **Autor/a** | _Nombre y apellidos_ |
-| **Web publicada** | _https://....vercel.app_ |
-| **Usuarios de prueba** | _Ver la entrega en el aula virtual (nunca pongas contraseñas aquí)_ |
+| **Autor/a** |BEÑAT CABANAS LOURIDO |
+| **Web publicada** |_https://digi-txirbil-project-nine.vercel.app/_ |
+| **Usuarios de prueba** | _ |
 
 ---
 
